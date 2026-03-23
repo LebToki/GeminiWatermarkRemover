@@ -12,7 +12,8 @@
   "scripts": {
     "dev": "node build.js",
     "build": "NODE_ENV=production node build.js",
-    "serve": "npx serve dist"
+    "serve": "npx serve dist",
+    "test": "node --test src/core/alphaMap.test.js"
   },
   "dependencies": {
     "exifr": "^7.1.3",
